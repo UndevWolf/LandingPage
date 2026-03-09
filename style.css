@@ -6,17 +6,115 @@
 body {
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
     height: 100vh;
+    font-family: "Roboto","Arial",sans-serif;
+    background-image: url("./images/bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #F5F5DC;
+}
+body > * {
+    flex:auto;
+    padding: 80px 20%;
+    display:flex;
 }
 header {
-    display: flex;
     position: sticky;
     top: 0;
-    justify-content: space-around;
+    justify-content: space-between;
+    padding: 10px 20%;
 }
 ul {
     list-style:none;
     display:flex;
     gap: 10px;
+}
+footer,header,.hero {
+    background-color: #1a1a1a; 
+}
+.hero {
+    justify-content: space-between;
+    align-items: center;
+    min-height: 45vh;
+    gap:10px; 
+}
+.banner {
+    display:flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.hero h1 {
+    font-size: 48px;
+}
+.hero p {
+    font-size:18px;
+}
+.item-cards {
+    justify-content:center;
+    align-items:center;
+    flex-direction: column;
+    gap: 40px;
+    padding: 50px 0px;
+}
+.item-cards h2 {
+    font-size:36px;
+    
+}
+.cards {
+    display:flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+.card {
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items:center;
+    text-align: center;
+    gap:10px;
+    width: 250px;
+    background-color: #1a1a1a96;
+    padding: 20px 10px;
+}
+.quote {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:36px;
+    font-weight:300;
+    background-color: #1a1a1acb;
+}
+.call-to-action {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.action {
+    display:flex;
+    justify-content: space-between;
+    background-color: #1a1a1acb;
+    padding: 40px 80px;
+    width: 100%;
+    border-radius: 10px;
+}
+footer {
+    justify-content:center;
+    align-items:center;
+    padding:0px;
+    flex: 0 0 10%;
+}
+button {
+    background-color:#D4AF37;
+    border-radius: 6px;
+    padding: 5px 15px;
+    color: #F5F5DC;
+}
+a {
+    text-decoration: none;
+    color: #F5F5DC
+}
+a:hover {
+    color:#D4AF37
 }
