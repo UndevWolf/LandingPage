@@ -6,7 +6,7 @@
 body {
     display: flex;
     flex-direction: column;
-    height: 100vh;
+    min-height: 100vh;
     font-family: "Roboto","Arial",sans-serif;
     background-image: url("./images/bg.png");
     background-size: cover;
@@ -26,6 +26,9 @@ header {
     justify-content: space-between;
     padding: 10px 20%;
 }
+.logo {
+    font-size: 24px;
+}
 ul {
     list-style:none;
     display:flex;
@@ -37,7 +40,6 @@ footer,header,.hero {
 .hero {
     justify-content: space-between;
     align-items: center;
-    min-height: 45vh;
     gap:10px; 
 }
 .banner {
@@ -60,7 +62,6 @@ footer,header,.hero {
 }
 .item-cards h2 {
     font-size:36px;
-    
 }
 .cards {
     display:flex;
@@ -73,6 +74,7 @@ footer,header,.hero {
     justify-content:center;
     align-items:center;
     text-align: center;
+    font-size:18px;
     gap:10px;
     width: 250px;
     background-color: #1a1a1a96;
@@ -91,6 +93,12 @@ footer,header,.hero {
     justify-content:center;
     align-items:center;
 }
+.call-to-action h3 {
+    font-size: 24px;
+}
+.call-to-action p {
+    font-size: 18px;
+}
 .action {
     display:flex;
     justify-content: space-between;
@@ -102,14 +110,15 @@ footer,header,.hero {
 footer {
     justify-content:center;
     align-items:center;
-    padding:0px;
-    flex: 0 0 10%;
+    padding:20px;
 }
 button {
     background-color:#D4AF37;
+    font-size:18px;
     border-radius: 6px;
-    padding: 5px 15px;
+    padding: 10px 25px;
     color: #F5F5DC;
+    white-space: nowrap;
 }
 a {
     text-decoration: none;
